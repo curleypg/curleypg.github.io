@@ -172,7 +172,8 @@
       }
 
       if (activity['Approved'] === 'y' && activity['Photography'] === 'y') {
-        photographyEle.innerHTML = '✅'
+        // A photo on the Square of the Day counts 2 times.
+        photographyEle.innerHTML = bonus.isBonus(activity) ? '✅ x2' : '✅'
       } else {
         photographyEle.innerHTML = ''
       }
