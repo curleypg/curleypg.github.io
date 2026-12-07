@@ -108,3 +108,12 @@
     clip-path: inset(50%);
     white-space: nowrap;
 }
+
+/* Square of the Day banner. */
+.bonus-banner {
+    border: 2px solid #c0392b;
+    background-color: #fdf2e9;
+    padding: 0 1rem;
+    margin: 1rem 0;
+    max-width: 60rem;
+}

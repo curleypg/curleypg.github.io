@@ -83,6 +83,7 @@
         <h1>Discord 12 Days of Running challenges completed report</h1>
         <p id="last-updated" style="display: none;">Reviewed submissions up to <strong><time id='update'></time></strong>.</p>
         <p>More recent submissions have yet to be reviewed.</p>
+        <div id="bonus-square" class="bonus-banner" hidden></div>
       </section>
       <section id="report-section">
         <label for="user-list">Find your submission report.</label>
@@ -96,6 +97,8 @@
             <tr>
               <th>Activity date</th>
               <th>Challenge completed</th>
+              <th>Square</th>
+              <th>Square of the Day</th>
               <th>Approved</th>
               <th>Photography Challenge</th>
               <th>Event Coordinator Notes</th>
@@ -111,6 +114,8 @@
   </body>
 
   <script src="./submissions.js"></script>
+  <script src="./bonus-squares.js"></script>
+  <script src="./bonus.js"></script>
   <script>  
     const getUsers = (subs) => {
       let users = []
@@ -146,6 +151,8 @@
       let row = document.createElement('tr')
       let datetimeEle = document.createElement('td')
       let challengeEle = document.createElement('td')
+      let squareEle = document.createElement('td')
+      let bonusEle = document.createElement('td')
       let approvedEle = document.createElement('td')
       let photographyEle = document.createElement('td')
       let ecNotesEle = document.createElement('td')
@@ -153,6 +160,8 @@
 
       datetimeEle.innerHTML = activity['Activity date']
       challengeEle.innerHTML = activity['Challenge completed']
+      squareEle.textContent = bonus.normalizeSquare(activity['Square'])
+      bonusEle.textContent = bonus.isBonus(activity) ? '🎯' : ''
 
       if (activity['Approved'] === 'y') {
         approvedEle.innerHTML = '✅'
@@ -170,6 +179,8 @@
 
       row.appendChild(datetimeEle)
       row.appendChild(challengeEle)
+      row.appendChild(squareEle)
+      row.appendChild(bonusEle)
       row.appendChild(approvedEle)
       row.appendChild(photographyEle)
       row.appendChild(ecNotesEle)
@@ -177,12 +188,12 @@
       return row
     }
 
-    const createTableCount = (count) => {
+    const createTableCount = (count, bonusCount) => {
       let row = document.createElement('tr')
       let countEle = document.createElement('td')
       countEle.setAttribute('colspan', document.querySelectorAll('table thead th').length)
 
-      countEle.innerHTML = '<strong>' + count + ' challenges completed.<strong>'
+      countEle.innerHTML = '<strong>' + count + ' challenges completed. ' + bonusCount + ' on the Square of the Day.</strong>'
 
       return countEle
     }
@@ -200,7 +211,9 @@
 
       let count = activities.filter(act => act['Approved'] === 'y').length
 
-      tbody.appendChild(createTableCount(count))
+      let bonusCount = activities.filter(act => bonus.isBonus(act)).length
+
+      tbody.appendChild(createTableCount(count, bonusCount))
 
       document.querySelector('#report-section').style.display = 'block'
     }
@@ -220,6 +233,8 @@
         document.querySelector('#update').innerHTML = localTime
       }
     }
+
+    bonus.render('bonus-square')
 
     const userList = getUsers(submissions)
     updateTime(submissions)

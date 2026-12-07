@@ -31,6 +31,8 @@
 
 <script src="https://code.jquery.com/jquery-3.7.1.slim.min.js"></script>
 <script src="./challenges.js"></script>
+<script src="./bonus-squares.js"></script>
+<script src="./bonus.js"></script>
 <script type="text/javascript">
 /*jslint browser: true, devel: true */
 /* global $ */
@@ -304,6 +306,7 @@ var bingoGenerator = {
 };
 
 $(document).ready(bingoGenerator.checkQS);
+$(document).ready(() => bonus.render("bonus-square"));
 </script>
 </head>
 <body>
@@ -338,6 +341,7 @@ $(document).ready(bingoGenerator.checkQS);
     <main>
       <div class="instructions">
         <h1>Discord's 12 Days of Running BINGO</h1>
+        <div id="bonus-square" class="bonus-banner" hidden></div>
         <p>Use the button to generate a Bingo card. You may generate a random card until you are happy :) Save, Print to PDF, or Screenshot the card to your device for your records. <strong>When you close this browser window the card will be gone forever unless you save it!</strong></p>    
 	<p>After you save your BINGO card either <a href="#">submit it via Google Form</a> or post a copy of the file in the event Channel and tag @Event Coordinators to submit.</p>
         <p>All challenges are listed in <a href="https://docs.google.com/document/d/1hj3VjVyPgEVh-r9Bj2RvXmooXMlCsxYUllbzzv94YQI/edit?usp=sharing" target="_blank">this document</a>.</p>
