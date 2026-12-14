@@ -32,11 +32,11 @@ const bonus = {
     return this.active().find(b => key !== '' && this.dateKey(b.date) === key);
   },
 
-  // True if an approved submission is on the bonus square of its activity date.
+  // True if the submission is approved and Bonus Approved on a day with a bonus square.
+  // The submissions have no Square column, so the reviewer's Bonus Approved mark decides.
   isBonus(sub) {
-    const record = this.forDate(sub['Activity date']);
-    return sub['Approved'] === 'y' && record !== undefined &&
-      this.normalizeSquare(record.square) === this.normalizeSquare(sub['Square']);
+    return sub['Approved'] === 'y' && sub['Bonus Approved'] === 'y' &&
+      this.forDate(sub['Activity date']) !== undefined;
   },
 
   formatDate(value) {

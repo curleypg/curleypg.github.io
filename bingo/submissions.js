@@ -6,6 +6,7 @@ const submissions = [
     "Activity date": "12/9/2026",
     "Photography": "",
     "Approved": "y",
+    "Bonus Approved": "",
     "Public comment": ""
   },
   {
@@ -15,6 +16,7 @@ const submissions = [
     "Activity date": "12/9/2026",
     "Photography": "",
     "Approved": "y",
+    "Bonus Approved": "",
     "Public comment": ""
   },
   {
@@ -24,6 +26,7 @@ const submissions = [
     "Activity date": "12/9/2026",
     "Photography": "",
     "Approved": "y",
+    "Bonus Approved": "",
     "Public comment": ""
   },
   {
@@ -33,6 +36,7 @@ const submissions = [
     "Activity date": "12/9/2026",
     "Photography": "",
     "Approved": "y",
+    "Bonus Approved": "",
     "Public comment": ""
   },
   {
@@ -42,6 +46,7 @@ const submissions = [
     "Activity date": "12/9/2026",
     "Photography": "",
     "Approved": "y",
+    "Bonus Approved": "",
     "Public comment": ""
   },
   {
@@ -51,6 +56,7 @@ const submissions = [
     "Activity date": "12/10/2026",
     "Photography": "",
     "Approved": "y",
+    "Bonus Approved": "",
     "Public comment": ""
   },
   {
@@ -60,6 +66,7 @@ const submissions = [
     "Activity date": "12/10/2026",
     "Photography": "",
     "Approved": "y",
+    "Bonus Approved": "",
     "Public comment": ""
   },
   {
@@ -69,6 +76,7 @@ const submissions = [
     "Activity date": "12/10/2026",
     "Photography": "",
     "Approved": "y",
+    "Bonus Approved": "",
     "Public comment": ""
   },
   {
@@ -78,6 +86,7 @@ const submissions = [
     "Activity date": "12/10/2026",
     "Photography": "",
     "Approved": "y",
+    "Bonus Approved": "",
     "Public comment": ""
   },
   {
@@ -87,6 +96,7 @@ const submissions = [
     "Activity date": "12/11/2026",
     "Photography": "",
     "Approved": "y",
+    "Bonus Approved": "",
     "Public comment": ""
   },
   {
@@ -96,6 +106,7 @@ const submissions = [
     "Activity date": "12/10/2026",
     "Photography": "",
     "Approved": "y",
+    "Bonus Approved": "",
     "Public comment": ""
   },
   {
@@ -105,6 +116,7 @@ const submissions = [
     "Activity date": "12/11/2026",
     "Photography": "",
     "Approved": "y",
+    "Bonus Approved": "",
     "Public comment": ""
   },
   {
@@ -114,6 +126,7 @@ const submissions = [
     "Activity date": "12/11/2026",
     "Photography": "",
     "Approved": "y",
+    "Bonus Approved": "",
     "Public comment": ""
   },
   {
@@ -123,6 +136,7 @@ const submissions = [
     "Activity date": "12/10/2026",
     "Photography": "",
     "Approved": "y",
+    "Bonus Approved": "",
     "Public comment": ""
   },
   {
@@ -132,6 +146,7 @@ const submissions = [
     "Activity date": "12/9/2026",
     "Photography": "",
     "Approved": "y",
+    "Bonus Approved": "",
     "Public comment": ""
   },
   {
@@ -141,6 +156,7 @@ const submissions = [
     "Activity date": "12/11/2026",
     "Photography": "",
     "Approved": "y",
+    "Bonus Approved": "",
     "Public comment": ""
   },
   {
@@ -150,6 +166,7 @@ const submissions = [
     "Activity date": "12/11/2026",
     "Photography": "",
     "Approved": "y",
+    "Bonus Approved": "",
     "Public comment": ""
   },
   {
@@ -159,6 +176,7 @@ const submissions = [
     "Activity date": "12/10/2026",
     "Photography": "",
     "Approved": "n",
+    "Bonus Approved": "",
     "Public comment": "Duplicate"
   },
   {
@@ -168,6 +186,7 @@ const submissions = [
     "Activity date": "12/10/2026",
     "Photography": "",
     "Approved": "y",
+    "Bonus Approved": "",
     "Public comment": ""
   },
   {
@@ -177,6 +196,257 @@ const submissions = [
     "Activity date": "12/11/2026",
     "Photography": "",
     "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/12/2026 9:20:35",
+    "Discord username": "TF",
+    "Challenge completed": "Cross-training activity",
+    "Activity date": "12/9/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/12/2026 9:22:25",
+    "Discord username": "TF",
+    "Challenge completed": "At least 5km",
+    "Activity date": "12/10/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/12/2026 9:23:40",
+    "Discord username": "TF",
+    "Challenge completed": "At least 30min",
+    "Activity date": "12/11/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/12/2026 12:03:19",
+    "Discord username": "Pitka",
+    "Challenge completed": "Cross-training activity",
+    "Activity date": "12/12/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/12/2026 12:05:34",
+    "Discord username": "Shasta",
+    "Challenge completed": "Hill Repeats",
+    "Activity date": "12/12/2026",
+    "Photography": "",
+    "Approved": "n",
+    "Bonus Approved": "n",
+    "Public comment": "Duplicate"
+  },
+  {
+    "Timestamp": "12/12/2026 15:57:38",
+    "Discord username": "mr",
+    "Challenge completed": "At least 16km",
+    "Activity date": "12/12/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/12/2026 15:58:47",
+    "Discord username": "mr",
+    "Challenge completed": "Cross-training activity",
+    "Activity date": "12/12/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/12/2026 17:42:08",
+    "Discord username": "kicks4tray",
+    "Challenge completed": "Cross-training activity",
+    "Activity date": "12/10/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/12/2026 17:46:19",
+    "Discord username": "kicks4tray",
+    "Challenge completed": "At least 5km",
+    "Activity date": "12/12/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/13/2026 1:10:12",
+    "Discord username": "rren_17",
+    "Challenge completed": "Run a race☃ 🏁",
+    "Activity date": "12/13/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/13/2026 3:46:48",
+    "Discord username": "bumfluff",
+    "Challenge completed": "8hr+ sleep 🛌",
+    "Activity date": "12/13/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/13/2026 4:41:48",
+    "Discord username": "you_are_me",
+    "Challenge completed": "At least 5km",
+    "Activity date": "12/11/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/13/2026 4:44:55",
+    "Discord username": "you_are_me",
+    "Challenge completed": "Strava Segment Top 3 Personal Effort 🏅",
+    "Activity date": "12/9/2026",
+    "Photography": "",
+    "Approved": "n",
+    "Bonus Approved": "",
+    "Public comment": "I do not see the Achievements"
+  },
+  {
+    "Timestamp": "12/13/2026 4:47:49",
+    "Discord username": "you_are_me",
+    "Challenge completed": "At least 30min",
+    "Activity date": "12/12/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/13/2026 9:39:00",
+    "Discord username": "_the_manta_ray",
+    "Challenge completed": "Run on snow☃ ❄️",
+    "Activity date": "12/13/2026",
+    "Photography": "Yes",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/13/2026 9:53:05",
+    "Discord username": "mr",
+    "Challenge completed": "Holiday Photography☃ 📷",
+    "Activity date": "12/13/2026",
+    "Photography": "Yes",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/13/2026 14:19:04",
+    "Discord username": "Pitka",
+    "Challenge completed": "200m elevation gain 🗻",
+    "Activity date": "12/13/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "y",
+    "Public comment": "Damn, son! 💪🏻"
+  },
+  {
+    "Timestamp": "12/13/2026 15:57:10",
+    "Discord username": "you_are_me",
+    "Challenge completed": "A single loop at least 10 times 🔄",
+    "Activity date": "12/13/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/13/2026 16:16:30",
+    "Discord username": "Hybridreamer",
+    "Challenge completed": "50m elevation gain ⛰️",
+    "Activity date": "12/13/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/13/2026 17:42:46",
+    "Discord username": "Shasta",
+    "Challenge completed": "At least 5km",
+    "Activity date": "12/12/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/13/2026 17:44:10",
+    "Discord username": "Shasta",
+    "Challenge completed": "Hill Repeats",
+    "Activity date": "12/13/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "y",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/13/2026 18:04:13",
+    "Discord username": "Nomz",
+    "Challenge completed": "Tempo workout",
+    "Activity date": "12/11/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/13/2026 18:36:15",
+    "Discord username": "Nomz",
+    "Challenge completed": "At least 21.1km",
+    "Activity date": "12/13/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/13/2026 22:02:01",
+    "Discord username": "kicks4tray",
+    "Challenge completed": "Out-and-back",
+    "Activity date": "12/13/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "y",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/14/2026 9:16:18",
+    "Discord username": "mr",
+    "Challenge completed": "Progression workout",
+    "Activity date": "12/14/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
     "Public comment": ""
   }
 ];

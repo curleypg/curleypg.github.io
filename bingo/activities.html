@@ -100,6 +100,7 @@
               <th>Square</th>
               <th>Square of the Day</th>
               <th>Approved</th>
+              <th id="bonus-approved-th" hidden>Bonus Approved</th>
               <th>Photography Challenge</th>
               <th>Event Coordinator Notes</th>
             </tr>
@@ -147,6 +148,9 @@
       return subs.filter(sub => sub['Discord username'].toLowerCase() === name && sub['Approved'] !== '')
     }
 
+    // Show the Bonus Approved column only if submissions.js has it.
+    const hasBonusApproved = submissions.some(sub => 'Bonus Approved' in sub)
+
     const createTableRow = (activity) => {
       let row = document.createElement('tr')
       let datetimeEle = document.createElement('td')
@@ -154,6 +158,7 @@
       let squareEle = document.createElement('td')
       let bonusEle = document.createElement('td')
       let approvedEle = document.createElement('td')
+      let bonusApprovedEle = document.createElement('td')
       let photographyEle = document.createElement('td')
       let ecNotesEle = document.createElement('td')
 
@@ -171,6 +176,12 @@
         row.setAttribute('class', 'unapproved')
       }
 
+      if (activity['Bonus Approved'] === 'y') {
+        bonusApprovedEle.innerHTML = '✅'
+      } else if (activity['Bonus Approved'] === 'n') {
+        bonusApprovedEle.innerHTML = '❌'
+      }
+
       if (activity['Approved'] === 'y' && activity['Photography'] === 'y') {
         // A photo on the Square of the Day counts 2 times.
         photographyEle.innerHTML = bonus.isBonus(activity) ? '✅ x2' : '✅'
@@ -183,6 +194,9 @@
       row.appendChild(squareEle)
       row.appendChild(bonusEle)
       row.appendChild(approvedEle)
+      if (hasBonusApproved) {
+        row.appendChild(bonusApprovedEle)
+      }
       row.appendChild(photographyEle)
       row.appendChild(ecNotesEle)
 
@@ -192,7 +206,7 @@
     const createTableCount = (count, bonusCount) => {
       let row = document.createElement('tr')
       let countEle = document.createElement('td')
-      countEle.setAttribute('colspan', document.querySelectorAll('table thead th').length)
+      countEle.setAttribute('colspan', document.querySelectorAll('table thead th:not([hidden])').length)
 
       countEle.innerHTML = '<strong>' + count + ' challenges completed. ' + bonusCount + ' on the Square of the Day.</strong>'
 
@@ -236,6 +250,7 @@
     }
 
     bonus.render('bonus-square')
+    document.querySelector('#bonus-approved-th').hidden = !hasBonusApproved
 
     const userList = getUsers(submissions)
     updateTime(submissions)
