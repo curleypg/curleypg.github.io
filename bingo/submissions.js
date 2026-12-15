@@ -325,9 +325,9 @@ const submissions = [
     "Challenge completed": "Strava Segment Top 3 Personal Effort 🏅",
     "Activity date": "12/9/2026",
     "Photography": "",
-    "Approved": "n",
+    "Approved": "y",
     "Bonus Approved": "",
-    "Public comment": "I do not see the Achievements"
+    "Public comment": "Click/tap on achievements to see details"
   },
   {
     "Timestamp": "12/13/2026 4:47:49",
@@ -444,6 +444,156 @@ const submissions = [
     "Discord username": "mr",
     "Challenge completed": "Progression workout",
     "Activity date": "12/14/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/14/2026 13:45:07",
+    "Discord username": "TF",
+    "Challenge completed": "Tempo workout",
+    "Activity date": "12/14/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/14/2026 15:14:21",
+    "Discord username": "bumfluff",
+    "Challenge completed": "Strava Segment Top 3 Personal Effort 🏅",
+    "Activity date": "12/14/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/14/2026 17:15:11",
+    "Discord username": "Nomz",
+    "Challenge completed": "Counterclockwise loop",
+    "Activity date": "12/14/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/15/2026 2:20:47",
+    "Discord username": "Pitka",
+    "Challenge completed": "8hr+ sleep 🛌",
+    "Activity date": "12/14/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/15/2026 9:37:42",
+    "Discord username": "mr",
+    "Challenge completed": "Sunrise run☃ 🌄",
+    "Activity date": "12/15/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/15/2026 15:02:19",
+    "Discord username": "Pitka",
+    "Challenge completed": "At least 30min",
+    "Activity date": "12/15/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/15/2026 15:03:01",
+    "Discord username": "Bumfluff",
+    "Challenge completed": "Clockwise loop",
+    "Activity date": "12/15/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/15/2026 17:26:04",
+    "Discord username": "cheese4all",
+    "Challenge completed": "Take a Segment Crown 🥇",
+    "Activity date": "12/13/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/15/2026 17:29:02",
+    "Discord username": "cheese4all",
+    "Challenge completed": "During a precipitation☃",
+    "Activity date": "12/15/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/15/2026 17:30:22",
+    "Discord username": "cheese4all",
+    "Challenge completed": "7th consecutive day",
+    "Activity date": "12/15/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/15/2026 17:31:58",
+    "Discord username": "cheese4all",
+    "Challenge completed": "Strava Segment Top 3 Personal Effort 🏅",
+    "Activity date": "12/11/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/15/2026 17:40:40",
+    "Discord username": "cheese4all",
+    "Challenge completed": "Intervals workout",
+    "Activity date": "12/10/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/15/2026 17:44:03",
+    "Discord username": "cheese4all",
+    "Challenge completed": "Counterclockwise loop",
+    "Activity date": "12/15/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/15/2026 17:57:26",
+    "Discord username": "cheese4all",
+    "Challenge completed": "Cross a body of water 🌊",
+    "Activity date": "12/13/2026",
+    "Photography": "",
+    "Approved": "y",
+    "Bonus Approved": "",
+    "Public comment": ""
+  },
+  {
+    "Timestamp": "12/15/2026 18:01:30",
+    "Discord username": "cheese4all",
+    "Challenge completed": "Sunset run☃ 🌇",
+    "Activity date": "12/12/2026",
     "Photography": "",
     "Approved": "y",
     "Bonus Approved": "",
